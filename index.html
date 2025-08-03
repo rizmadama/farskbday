@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sayang!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <audio id="bgMusic" loop>
+            <source src="music.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+        
+        <img id="capybara" src="capybara.png" alt="Capybara" onclick="startAnimationIndex()">
+        
+        <div id="envelope" class="envelope">
+            <img src="envelope.png" alt="Envelope">
+            <div id="letter" class="letter hidden">
+                <p>Happy B'day bby, All the best wishes to u and have a wonderful day<br>filled with joy and laughter.<br> and I love u bby wkwk</p>
+            </div>
+        </div>
+        <button id="nextBtn" class="hidden lanjut-button" onclick="location.href='rose.html'">Click for next message </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
